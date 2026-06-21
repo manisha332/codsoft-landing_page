@@ -1,0 +1,243 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:black;
+    color:white;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    border-bottom:2px solid #d4af37;
+    position:sticky;
+    top:0;
+    background:black;
+    
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    border:2px solid #d4af37;
+}
+
+.logo h1{
+    color:#d4af37;
+    font-size:2rem;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    font-size:1.1rem;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* Hero Section */
+
+.hero{
+    padding:10px 10%;
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.hero p{
+    max-width:900px;
+    margin:auto;
+    font-size:1.3rem;
+}
+
+.hero img{
+    width:350px;
+    max-width:100%;
+    margin:40px 0;
+    border-radius:20px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#d4af37;
+    color:black;
+    padding:15px 35px;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-4px);
+}
+
+/* Collection Sections */
+
+.stiletto,
+.crystal,
+.satin,
+.redcarpet{
+    padding:70px 8%;
+}
+
+.stiletto h1,
+.crystal h1,
+.satin h1,
+.redcarpet h1{
+    text-align:center;
+    color:#d4af37;
+    font-size:3rem;
+    margin-bottom:50px;
+}
+
+/* Product Cards */
+
+.Heels-Container,
+.heels-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.heel-card,
+.Heel-Card{
+    width:300px;
+    background:#111;
+    border:1px solid #d4af37;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    transition:0.4s;
+}
+
+.heel-card:hover,
+.Heel-Card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px rgba(212,175,55,0.5);
+}
+
+.heel-card img,
+.Heel-Card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.heel-card h2,
+.Heel-Card h2{
+    padding:15px;
+    font-size:1rem;
+}
+
+.heel-card h3,
+.Heel-Card h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.heel-card button,
+.Heel-Card button{
+    background:#d4af37;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    margin-bottom:20px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.heel-card button:hover,
+.Heel-Card button:hover{
+    background:white;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    border-top:2px solid #d4af37;
+    margin-top:60px;
+    padding:30px;
+}
+
+footer p{
+    margin-bottom:20px;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+.social-links a{
+    color:#d4af37;
+    font-size:2rem;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    color:white;
+    transform:scale(1.2);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    .heel-card,
+    .Heel-Card{
+        width:100%;
+        max-width:350px;
+    }
+}
